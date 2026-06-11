@@ -1,0 +1,25 @@
+*
+{
+    font-family: Calibri;
+}
+
+input, button{
+    margin-top: 5px;
+}
+
+p
+{
+    color:#8a4c82;
+    font-size: 30px;
+}
+
+h1{
+    color:#6fb39c;
+}
+span
+{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    color: #8a4c82;
+    text-shadow: 5px 5px 10px #79e9c3;
+}
